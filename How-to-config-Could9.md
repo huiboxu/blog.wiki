@@ -6,6 +6,8 @@
 6. Open Terminal to config development environment:
 
    $git checkout cleanblog
+
    $npm install
+
    $./mongo
    
